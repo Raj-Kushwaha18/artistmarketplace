@@ -1,0 +1,126 @@
+.App {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #ffffff;
+  min-height: 100vh;
+}
+
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.user-welcome {
+  text-align: center;
+  margin-bottom: 20px;
+  padding: 30px 20px;
+  background: white;
+}
+
+.user-welcome h2 {
+  color: #333;
+  margin: 0 0 10px 0;
+  font-weight: 600;
+}
+
+.user-welcome p {
+  color: #767676;
+  margin: 0;
+  font-size: 16px;
+}
+
+.user-welcome.fade-out {
+  animation: fadeOut 1.5s ease-in-out 3.5s forwards;
+}
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+}
+
+.login-prompt {
+  text-align: center;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  color: #666;
+}
+
+
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.cart-btn-modal {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  flex: 1;
+}
+
+.cart-btn-modal:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.buy-btn {
+  flex: 1;
+}
+
+.seller-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  padding: 0 20px;
+}
+
+.tab-btn {
+  background: #f1f1f1;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tab-btn:hover {
+  background: #e0e0e0;
+  transform: translateY(-1px);
+}
+
+.tab-btn.active {
+  background: #e60023;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .seller-tabs {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .tab-btn {
+    padding: 10px 16px;
+    font-size: 12px;
+  }
+}
